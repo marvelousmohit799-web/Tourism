@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tourism Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>🌍 Smart Tourism</h1>
+
+        <button class="login-btn"
+        onclick="window.location.href='login.html'">
+            Login
+        </button>
+    </header>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+        <input type="text"
+        placeholder="Search destinations, hotels, guides...">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Explore Incredible India</h2>
+
+            <p>
+                Discover destinations, hotels, transport,
+                restaurants and AI-powered travel planning.
+            </p>
+
+            <button
+            onclick="window.location.href='destinations.html'">
+                Explore Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <h2 class="section-title">Services</h2>
+
+    <div class="categories">
+
+        <div class="card"
+        onclick="window.location.href='destinations.html'">
+
+            <i class="fa-solid fa-mountain"></i>
+            <h3>Destinations</h3>
+            <p>Popular tourist places</p>
+
+        </div>
+
+        <div class="card"
+        onclick="window.location.href='hotels.html'">
+
+            <i class="fa-solid fa-hotel"></i>
+            <h3>Hotels</h3>
+            <p>Book best stays</p>
+
+        </div>
+
+        <div class="card"
+        onclick="window.location.href='transport.html'">
+
+            <i class="fa-solid fa-car"></i>
+            <h3>Transport</h3>
+            <p>Travel services</p>
+
+        </div>
+
+        <div class="card"
+        onclick="window.location.href='restaurants.html'">
+
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Restaurants</h3>
+            <p>Food & dining</p>
+
+        </div>
+
+    </div>
+
+    <!-- Popular Places -->
+    <h2 class="section-title">Popular Destinations</h2>
+
+    <div class="places">
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+            <h3>Taj Mahal</h3>
+            <p>Agra, India</p>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <h3>Goa Beach</h3>
+            <p>Goa, India</p>
+        </div>
+
+        <div class="place-card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963">
+            <h3>Jaipur</h3>
+            <p>Pink City</p>
+        </div>
+
+    </div>
+
+    <!-- AI Assistant -->
+    <div class="assistant">
+
+        <div>
+            <h2>🤖 AI Travel Assistant</h2>
+
+            <p>
+                Get personalized travel recommendations,
+                hotels and trip planning.
+            </p>
+        </div>
+
+        <button id="aiBtn">
+            Ask AI
+        </button>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="destinations.html">
+            <i class="fa-solid fa-compass"></i>
+            <span>Explore</span>
+        </a>
+
+        <a href="hotels.html">
+            <i class="fa-solid fa-hotel"></i>
+            <span>Hotels</span>
+        </a>
+
+        <a href="transport.html">
+            <i class="fa-solid fa-car"></i>
+            <span>Transport</span>
+        </a>
+
+        <a href="login.html">
+            <i class="fa-solid fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+    </nav>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
